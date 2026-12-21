@@ -1,0 +1,39 @@
+{
+    "name": "openscad-extension-pack",
+    "displayName": "OpenSCAD Extension Pack",
+    "description": "A curated collection of extensions for OpenSCAD development, combining intelligent language support and interactive 3D visualization.",
+    "version": "1.0.0",
+    "publisher": "papasbikeworks",
+    "author": {
+        "name": "Papa's Bike Works",
+        "url": "https://papasbikeworks.com/"
+    },
+    "license": "MIT",
+    "engines": {
+        "vscode": "^1.100.0"
+    },
+    "categories": [
+        "Extension Packs"
+    ],
+    "keywords": [
+        "openscad",
+        "cad",
+        "3d printing",
+        "parametric design",
+        "3d modeling",
+        "extension pack"
+    ],
+    "icon": "icon.png",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/papasbikeworks/openscad-extension-pack.git"
+    },
+    "bugs": {
+        "url": "https://github.com/papasbikeworks/openscad-extension-pack/issues"
+    },
+    "homepage": "https://github.com/papasbikeworks/openscad-extension-pack#readme",
+    "extensionPack": [
+        "Leathong.openscad-language-support",
+        "thijsdaniels.vscode-openscad-preview"
+    ]
+}
