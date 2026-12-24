@@ -2,7 +2,7 @@
     "name": "openscad-extension-pack",
     "displayName": "OpenSCAD Extension Pack",
     "description": "A curated collection of extensions for OpenSCAD development, combining intelligent language support and interactive 3D visualization.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "publisher": "papasbikeworks",
     "author": {
         "name": "Papa's Bike Works",
@@ -10,7 +10,7 @@
     },
     "license": "MIT",
     "engines": {
-        "vscode": "^1.100.0"
+        "vscode": "^1.105.1"
     },
     "categories": [
         "Extension Packs"
